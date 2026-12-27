@@ -8,6 +8,8 @@ hierarchy, audits with approvals, label printing, Dell warranty lookup.
   <img src="docs/screenshot-light.png" alt="Equipment search in ITEM, listing devices with their type, model, vendor, assigned person and location">
 </picture>
 
+[Watch the demo video](public/item-demo.mp4) (3 minutes)
+
 ## Tech Stack
 
 - Bun (runtime)
