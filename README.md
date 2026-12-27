@@ -3,6 +3,11 @@
 Server-side-rendered tracker for IT equipment: hardware records, location
 hierarchy, audits with approvals, label printing, Dell warranty lookup.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshot-dark.png">
+  <img src="docs/screenshot-light.png" alt="Equipment search in ITEM, listing devices with their type, model, vendor, assigned person and location">
+</picture>
+
 ## Tech Stack
 
 - Bun (runtime)
